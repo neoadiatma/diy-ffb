@@ -1,0 +1,1 @@
+hello this is a test git configuration on my system
